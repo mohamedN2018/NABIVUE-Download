@@ -4,6 +4,8 @@ https://mohamednabilpro.deplois.net
 
 You may install and use NABIVUE free of charge, at home and at work, on any number of computers.
 You may share the original installer unchanged. You may not sell it or present it as your own work.
+You may not decompile, take apart or modify the NABIVUE program itself, or distribute a changed copy of it,
+except where the law or the licences below give you that right.
 
 NABIVUE uses open-source components, such as mpv, FFmpeg and .NET, each under its own licence.
 Their licences are in the "licenses" folder and in THIRD_PARTY_NOTICES.md. Nothing here limits the rights
@@ -19,6 +21,7 @@ Play and share only media you have the right to use.
 
 يمكنك تثبيت NABIVUE واستخدامه مجانًا، في المنزل أو العمل، وعلى أي عدد من الأجهزة.
 يمكنك مشاركة ملف التثبيت الأصلي دون تعديل. ولا يجوز بيعه أو نسبته إلى نفسك.
+ولا يجوز فك برنامج NABIVUE نفسه أو استخراج كوده أو تعديله أو نشر نسخة معدلة منه، إلا فيما يسمح به القانون أو التراخيص المذكورة أدناه.
 
 يستخدم NABIVUE مكونات مفتوحة المصدر مثل mpv وFFmpeg و.NET، ولكل منها ترخيصه. تجد التراخيص في مجلد
 "licenses" وفي ملف THIRD_PARTY_NOTICES.md. ولا يحد ما هنا من الحقوق التي تمنحها لك تلك التراخيص، ومنها
