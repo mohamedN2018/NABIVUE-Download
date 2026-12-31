@@ -1,0 +1,28 @@
+NABIVUE 1.0.0
+Copyright © 2026 Mohamed Nabil Pro. All rights reserved.
+https://mohamednabilpro.deplois.net
+
+You may install and use NABIVUE free of charge, at home and at work, on any number of computers.
+You may share the original installer unchanged. You may not sell it or present it as your own work.
+
+NABIVUE uses open-source components, such as mpv, FFmpeg and .NET, each under its own licence.
+Their licences are in the "licenses" folder and in THIRD_PARTY_NOTICES.md. Nothing here limits the rights
+those licences give you, including replacing libmpv-2.dll with your own build and the reverse engineering
+needed to debug such a change.
+
+NABIVUE is provided "as is", without warranty of any kind, to the extent the law allows.
+Play and share only media you have the right to use.
+
+------------------------------------------------------------
+
+حقوق النشر © 2026 محمد نبيل برو. جميع الحقوق محفوظة.
+
+يمكنك تثبيت NABIVUE واستخدامه مجانًا، في المنزل أو العمل، وعلى أي عدد من الأجهزة.
+يمكنك مشاركة ملف التثبيت الأصلي دون تعديل. ولا يجوز بيعه أو نسبته إلى نفسك.
+
+يستخدم NABIVUE مكونات مفتوحة المصدر مثل mpv وFFmpeg و.NET، ولكل منها ترخيصه. تجد التراخيص في مجلد
+"licenses" وفي ملف THIRD_PARTY_NOTICES.md. ولا يحد ما هنا من الحقوق التي تمنحها لك تلك التراخيص، ومنها
+استبدال ملف libmpv-2.dll بنسختك والهندسة العكسية اللازمة لاختبار ذلك.
+
+يُقدَّم NABIVUE "كما هو" دون أي ضمان، في الحدود التي يسمح بها القانون.
+شغّل وشارك فقط الوسائط التي لك حق استخدامها.

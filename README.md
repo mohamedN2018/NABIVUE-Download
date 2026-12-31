@@ -1,0 +1,40 @@
+# NABIVUE
+
+A free video, music and reels player for Windows 10 (2004 or later) and Windows 11, 64-bit. By Mohamed Nabil Pro.
+
+**[Download the latest release](https://github.com/mohamedN2018/NABIVUE-Download/releases/latest)** · [Website](https://mohamednabilpro.deplois.net)
+
+![Films in NABIVUE](images/films.jpg)
+
+## What it does
+
+- **Keeps your library apart:** films, series, other videos, songs, video clips, recordings and reels each have their own section. NABIVUE reads the type and origin (Arabic, foreign, Turkish, Indian, Asian, animation) from folder names, file names and the language of the sound, and you can set it yourself for any folder or file.
+- **Filters:** origin, quality, year, length, watched state and genre, several at once, with the number of results beside each choice.
+- **Reels:** smooth swiping with volume, speed and a time bar inside the reel.
+- **Plays in the background:** minimising hides the window beside the clock and playback goes on.
+- **A speaker for each window:** a film on the speakers, another on headphones, music on a third output.
+- **Picture and sound:** hardware decoding, picture and sound modes, 10-band equalizer, subtitles in SRT, ASS, SSA and VTT, two at a time.
+- **107 languages**, nine of them right-to-left. Arabic and English are the original texts; the others are AI translations that native speakers have not reviewed yet. Corrections are welcome.
+- **Private:** no account, no ads, no tracking. It works without internet.
+
+| Reels | Filters, in Arabic |
+|---|---|
+| ![A reel with its controls](images/reels.jpg) | ![Arabic films and the filters](images/filters-ar.jpg) |
+
+## Install
+
+Run `NABIVUE-1.0.0-setup.exe`, or unpack `NABIVUE-1.0.0-portable.zip` and start `NABIVUE.exe`. The files are not signed with a paid certificate, so Windows SmartScreen may ask before the first start. Compare the file with `SHA256SUMS.txt` if you want to be sure it is the original.
+
+## العربية
+
+مشغل فيديو وموسيقى وريلز مجاني لـ Windows، بواجهة عربية كاملة من اليمين لليسار و106 لغات أخرى. يفصل الأفلام عن المسلسلات والأغاني عن التسجيلات، ويقسم الأفلام إلى عربية وأجنبية وغيرها، ويعمل دون إنترنت. [تنزيل آخر إصدار](https://github.com/mohamedN2018/NABIVUE-Download/releases/latest).
+
+## Problems and ideas
+
+Open an [issue](https://github.com/mohamedN2018/NABIVUE-Download/issues) and say what happened, which Windows you use and the type of the file. Please do not attach private files.
+
+## Rights
+
+Copyright © 2026 Mohamed Nabil Pro. The program is free to use under its [terms](NABIVUE-TERMS.txt); its source code is not public. mpv, FFmpeg and the other components keep their own licences, and their source is available from their authors: [third-party notices](THIRD_PARTY_NOTICES.md).
+
+Film stills: Big Buck Bunny (2008), Sintel (2010) © Blender Foundation, CC BY 3.0. The other posters and titles were made for these pictures.
