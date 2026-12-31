@@ -9,6 +9,7 @@ A free video, music and reels player for Windows 10 (2004 or later) and Windows 
 ## What it does
 
 - **Keeps your library apart:** films, series, other videos, songs, video clips, recordings and reels each have their own section. NABIVUE reads the type and origin (Arabic, foreign, Turkish, Indian, Asian, animation) from folder names, file names and the language of the sound, and you can set it yourself for any folder or file.
+- **A tidy page:** a whole series is one card with its seasons and episodes inside. Show the library as posters, wide pictures, small pictures or a list, and close or open every group with one button.
 - **Filters:** origin, quality, year, length, watched state and genre, several at once, with the number of results beside each choice.
 - **Reels:** smooth swiping with volume, speed and a time bar inside the reel.
 - **Plays in the background:** minimising hides the window beside the clock and playback goes on.
@@ -20,6 +21,8 @@ A free video, music and reels player for Windows 10 (2004 or later) and Windows 
 | Reels | Filters, in Arabic |
 |---|---|
 | ![A reel with its controls](images/reels.jpg) | ![Arabic films and the filters](images/filters-ar.jpg) |
+
+![Folders closed into cards](images/series.jpg)
 
 ## Install
 
