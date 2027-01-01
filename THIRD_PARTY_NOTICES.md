@@ -1,10 +1,13 @@
 # THIRD PARTY NOTICES
 
-النصوص الكاملة في فولدر `licenses` جنب البرنامج بعد التثبيت.
+النصوص الكاملة في فولدر `licenses` جنب البرنامج.
 
 | المكون | الإصدار | الترخيص | المصدر |
 |---|---|---|---|
 | libmpv (mpv وFFmpeg وlibplacebo وlibass ومكتبات مدمجة) | 0.42.0 | LGPLv3 | https://github.com/mpv-player/mpv/releases/tag/v0.42.0 |
+| Bergamot translator (Mozilla) | 0.6.0 | MPL-2.0 | https://github.com/mozilla/translations |
+| ملفات الترجمة من إنجليزي لعربي (Mozilla) | en-ar base-memory | MPL-2.0 | https://github.com/mozilla/translations |
+| ملفات باقي لغات الترجمة (Mozilla)، بتتحمل وقت الحاجة ومش جوه البرنامج | الأحدث وقت التحميل | MPL-2.0 | https://github.com/mozilla/translations |
 | Windows App SDK / WinUI 3 | 2.7.2 | Microsoft Software License Terms | nuget.org |
 | .NET Runtime | 10.0 | MIT | https://github.com/dotnet/runtime |
 | CommunityToolkit.Mvvm | 8.4.2 | MIT | nuget.org |
@@ -12,6 +15,10 @@
 | SQLitePCLRaw | 2.1.14 | Apache-2.0 | nuget.org |
 | SQLite | مدمج | Public domain | https://sqlite.org |
 | Serilog, Serilog.Sinks.File | 4.4.2, 8.0.0 | Apache-2.0 | nuget.org |
+
+## Bergamot translator
+
+الملفين `Assets\translate\bergamot-translator.js` و`.wasm` زي ما هما من Mozilla من غير تعديل، وكمان ملفات `Assets\translate\packs\en-ar` بعد فك الضغط بس. النص الكامل للرخصة في `licenses\MPL-2.0.txt`.
 
 ## libmpv
 
