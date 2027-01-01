@@ -18,7 +18,8 @@ A free video, music and reels player for Windows 10 (2004 or later) and Windows 
 - **A speaker for each window:** a film on the speakers, another on headphones, music on a third output.
 - **Picture and sound:** hardware decoding, picture and sound modes, 10-band equalizer, subtitles in SRT, ASS, SSA and VTT, two at a time.
 - **107 languages**, nine of them right-to-left. Arabic and English are the original texts; the others are AI translations that native speakers have not reviewed yet. Corrections are welcome.
-- **Private:** no account, no ads, no tracking. It works without internet.
+- **Subtitles in your language:** the language of Windows is the default. When a video only has a subtitle in another language, NABIVUE translates it on your computer. English to Arabic is built in. The files for another language are downloaded once from Mozilla, free and without an account. When a video has no subtitle at all, a button opens opensubtitles.com in your browser with the name of the film.
+- **Private:** no account, no ads, no tracking. It works without internet; only the files for more translation languages need it once.
 
 | Watching, with the queue beside the film | Music, with lyrics and the sound wave |
 |---|---|
