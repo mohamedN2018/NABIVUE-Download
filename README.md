@@ -8,13 +8,14 @@ A free video, music and reels player for Windows 10 (2004 or later) and Windows 
 
 ## What it does
 
-- **Keeps your library apart:** films, series, other videos, songs, video clips, recordings and reels each have their own section. NABIVUE reads the type and origin (Arabic, foreign, Turkish, Indian, Asian, animation) from folder names, file names and the language of the sound, and you can set it yourself for any folder or file.
+- **Keeps your library apart:** films, series, other videos, songs, video clips, recitations of the Quran, recordings and reels each have their own section. NABIVUE reads the type and origin (Arabic, foreign, Turkish, Indian, Asian, animation) from folder names, file names and the language of the sound, and you can set it yourself for any folder or file.
 - **A tidy page:** a whole series is one card with its seasons and episodes inside. Show the library as posters, wide pictures, small pictures or a list, and close or open every group with one button.
 - **Filters:** origin, quality, year, length, watched state and genre, several at once, with the number of results beside each choice.
 - **Music with its sound wave:** the time bar draws the whole song, with the part you heard in red. Lyrics follow the song.
 - **Opens each file its own way:** an upright video opens as a reel and a song opens with its cover, words and wave, from Windows or from inside. You can choose otherwise in Settings.
 - **Reels:** smooth swiping with volume, speed and a time bar inside the reel.
-- **Plays in the background:** minimising hides the window beside the clock and playback goes on.
+- **One folder is enough:** choose a folder on the first page and everything inside it, mixed or not, is found and put in its own section.
+- **Plays in the background:** minimising hides the window and playback goes on. Music leaves a small strip of controls inside the taskbar, a video goes on in a very small picture above it, each can be dragged anywhere and stays there, and each can be switched off in the settings.
 - **A speaker for each window:** a film on the speakers, another on headphones, music on a third output.
 - **Picture and sound:** hardware decoding, picture and sound modes, 10-band equalizer, subtitles in SRT, ASS, SSA and VTT, two at a time.
 - **107 languages**, nine of them right-to-left. Arabic and English are the original texts; the others are AI translations that native speakers have not reviewed yet. Corrections are welcome.
